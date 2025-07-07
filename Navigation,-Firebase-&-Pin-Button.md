@@ -7,22 +7,16 @@
 - **Geolocator** & **Permission Handler**
 - **Speed Dial Button**
 
----
-
 ## Firebase Setup
 - Firebase initialized in `main.dart` using `DefaultFirebaseOptions`.
 - User authentication handled via `StreamBuilder`
 - Firestore integrated to store pinned locations
-
----
 
 ## Mapbox Integration
 
 - Access token loaded via .env using flutter_dotenv.
 - MapWidget renders the map
 - Live location puck enabled.
-
----
 
 ## Pinning Locations
 
