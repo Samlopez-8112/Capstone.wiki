@@ -39,14 +39,19 @@ Access of the map visuals is handled in home_page.dart
 
 The build() method contains our page within a Scaffold, containing a stack. 
 The beginning of the 'stack' under the widget build() accesses the map via initializing a MapWidget object. 
+Following 'Position()' calls are used to place buttons and widgets within the page, they should be appropriately named and commented to assist in additions.
+
+The _setupPositionTracking method handles the logic of following the user's location. 
+
+If one wishes to adjust the current perspective of the user, look into `distanceFilter`, which determines the distance (in meters) a user can travel before the camera updates, and `zoom` levels. Zoom levels can handle decimal places, and values between 14 and 17 are reasonable for a top-down user experience.
 
 Various MapBox options are accessed via the *mapboxMapController* variable.
-
 See https://pub.dev/documentation/mapbox_maps_flutter/2.9.0/mapbox_maps_flutter/ for class methods available in the flutter variant of mapbox. 
 
 ***
 **GEOLOCATOR**
 ***
 For use with geolocator, importing of mapbox and geolocator require 'as __' identifiers because the two packages share some class names. 
+For consistency, we import `mapbox_maps_flutter as mb` and `geolocator as gl`
 
 As of writing, in our home page, geolocator is used to determine the user's current position, and adjust MapBox's 'Camera' location to the user.
