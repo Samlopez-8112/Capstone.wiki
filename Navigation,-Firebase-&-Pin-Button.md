@@ -1,5 +1,3 @@
-# Feature Overview: Navigation, Firebase & Pin Button
-
 ## Technologies
 - **Flutter**
 - **Firebase** (Auth, Firestore)
