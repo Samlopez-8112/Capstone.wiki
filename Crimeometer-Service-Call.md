@@ -1,8 +1,8 @@
-## WIP
-troubleshooting is still in progress for successful API calls 
 
 ## API Access
+
 As of 9/19/2025 A real key through has been retrieved through Crimeometer
+Successful API calls are now being made, for a limit of 150 monthly, to reset around the 9th of the month.
 Previous code exists for dummy-data based features, lingering code should be trimmed and documented.
 To make use of API, include CRIMEOMETER_API_KEY=keygivenindiscordprivately inside of your .env file for the project
 
