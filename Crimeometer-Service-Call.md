@@ -1,15 +1,15 @@
 ## WIP
-troubleshooting is still in progress for successful API calls ; the data from the trial key is particularly limited
+troubleshooting is still in progress for successful API calls 
 
-## Trial usage
+## API Access
+As of 9/19/2025 A real key through has been retrieved through Crimeometer
+Previous code exists for dummy-data based features, lingering code should be trimmed and documented.
+To make use of API, include CRIMEOMETER_API_KEY=keygivenindiscordprivately inside of your .env file for the project
 
-As of 7/24/25 Crimeometer has not sent over the full API key for embeddable crime map functionality.
+A single page of 10 results counts as 1 API call, and is currently the default for most features.
 
-Until this occurs, the public Crimeometer trial key `k3RAzKN1Ag14xTPlculT39RZb38LGgsG8n27ZycG` is used for feature testing.
-Ensure that this key is in the env file, under `CRIMEOMETER_API_KEY`
-
-
-10 API calls can be made each hour with the trial key, so be vigilant about bug testing features involving an API call
+## Test environment
+A screen has been added, crimeAPItest.dart, which can be used to manually input values into an API call and view the result as a list
 
 ## Service logic
 For now, the crimeometer service takes coordinates as input, and returns crime within a radius and timeframe of the given coordinates.
