@@ -1,10 +1,6 @@
-## Fixture-backed data 
+## Data source
 
-All instances of crimes currently in use are stored in a JSON file `crime_example.json` under the `/assets` directory 
-
-Calls via RapidAPI have not proven to work without a direct key from Crimeometer.
-
-For now, a 100-object JSON formatted with the same fields as Crimeometer is used as a crime data source.
+As of sprint 4, all displayed data is handled through the crimeometer_service
 
 ## Models
 
