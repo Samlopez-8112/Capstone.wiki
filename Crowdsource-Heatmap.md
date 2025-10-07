@@ -22,7 +22,9 @@ FirebaseFirestore.instance
 
 Filters through ratings and orders it by the center.lat, then there is the intensity based on ((5-whatever rating) * timedecay) / 4 where timedecay = 0.5 * (ageDays/60) older reports fade, data from 3 years ago can change. 
 
-onTap finds the nearest circle and based on the center point, pulls up the person's rating, reasons, how large is the circle, and timestamp. If two circles overlap, then it chooses the center closest to the person's tap. 
+Adding to the intensity is now the layers of circles a certain point has, making a display where the circle 'fades out' the further from the point of reference the user rates. 
+
+onTap collects the ratings in the form of layers that are on that specific point, then takes the average of all the ratings (like a rating with a 5 and a rating with a 4 makes it a 4.5), and collects all the reasons and the number of times each reason was used. As well as how many ratings it collected. Now it also pulls an endorsement button which will give an endorsement or agree with the rating and reasons displaying it underneath the number of ratings.   
 
 Firestore Security Rules 
 Update rules to allow signed-in users to read other user's reasons and ratings under:
