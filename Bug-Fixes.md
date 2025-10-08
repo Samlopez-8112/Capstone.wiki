@@ -7,6 +7,7 @@ Bug fixes completed during Sprint 5 Include:
 * Changed user tracking to disable when the user pans camera (fixes multiple camera snap-back issues)
 * Fixed issue of singular incorrect marker showing through filter
 * Adjusted some UI selection popups to occur at more logical times
+* Slider bars now use miles rather than meters, selection is more accurate
 
 ## To do
 
