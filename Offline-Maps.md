@@ -1,14 +1,19 @@
-This feature adds offline maps support to the ByPassr app. The features includes:
-- Select an area on the map.
-- Download map tiles and Points of Interest (POIs).
-- View saved maps offline, even without internet.
-- Manage the saved maps.
-- Toggle “Saved” mode to preview cached tiles and POIs.
-= Filter POIs.
+This feature enables users to download and view maps and Points of Interest (POIs) offline in the ByPassr app.
 
-When a user downloads the maps, it actually saves:
+The core functionalities of this feature are:
 
-1. Map tiles into local storage
-2. POIs (hospitals, police, gas, mechanics) into JSON files
+* Select an area on the map (up to a 50-mile radius) for offline use.
 
-The area that can be saved is limited to a maximum of 50 miles from the location selected by the user. Users have the ability to rename, resize, and delete saved maps as needed. When the Saved Mode is enabled, the map transitions to an offline tile overlay, utilizing data from local storage. POI markers are loaded from JSON, and POI filter buttons, similar to those found in online maps, function offline. The POI categories remain consistent with the online mode, encompassing hospitals, police stations, gas stations, and mechanics. 
+* Download map tiles and Points of Interest (POIs).
+
+* View saved maps offline, even without an internet connection.
+
+* Seamlessly switch to Saved Mode to view cached maps and POIs.
+
+* Filter POIs by category while offline.
+
+* Manage offline map packs like rename, resize, or delete previously saved areas.
+
+The offline system includes a clear download progress bar, supports star ratings and reviews for each POI, and automatically syncs reviews added offline once the device reconnects to the internet. The map loads smoothly across different zoom levels, handles missing tiles, and shows alerts if any part of the map is incomplete.
+
+All downloaded items are stored locally; map tiles are saved in folders, POIs are kept as small JSON files, and map details are stored in a single packs file. This allows the users to find nearby services and share feedback even without an internet connection.
