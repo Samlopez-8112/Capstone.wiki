@@ -12,6 +12,17 @@ crime_severity.dart contains an enum CrimeSeverity, labeling crimes as 'Low' 'Me
 
 For the classifySeverity method, each offense fetched within an area is checked for strings such as 'assault' or 'theft'. A match will set the crime's severity to it's corresponding level.
 
+## Assets
+
+An marker asset exists for each category described in the `Crime Filter` documentation. They are as follows:
+`violent, theft, drug, property, vehicle, other`.
+Each marker is a single asset, with it's color hard-set with it's category, as filter categories align with severity categorizations.
+
+I.e all theft crimes are "medium", all violent crimes are "high", and their corresponding colors are orange and red.
+
+Be vigilant of `other` markers, as their asset is a green (low severity) marker with no logo. Severe crimes that have yet to be categorized may show as an 'other' marker, dismissing it's severity.
+
+
 ## Services
 
 ### crime_data_source
