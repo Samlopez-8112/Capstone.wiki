@@ -10,7 +10,7 @@ Bug fixes completed during Sprint 5 Include:
 * Slider bars now use miles rather than meters, selection is more accurate
 
 ### Sprint 6
-Bug fixes completed during Sprint 5 Include:
+Bug fixes completed during Sprint 6 Include:
 
 * Fixed some instances of text displaying literal toString() logic
 * Adjusted buttons to be of similar format throughout program
