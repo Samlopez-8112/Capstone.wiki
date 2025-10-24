@@ -1,6 +1,7 @@
 ## Data source
 
 As of sprint 4, all displayed data is handled through the crimeometer_service
+Fixture logic exists for when API calls are unavailable.
 
 ## Models
 
