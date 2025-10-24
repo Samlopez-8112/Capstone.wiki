@@ -7,15 +7,9 @@ Visual emulate Crowdsource Heatmap logic, with brighter reds representing a high
 
 ## Opacity / Red Color Scheme
 
-As of writing, all crime incidents form a circle of the same size; 160 meters.
-Their opacity is based on their crime's severity readings (see Crime Marker logic) 
+For clarity's sake, only medium and high rated crimes will produce a heatmap circle. High severity crimes create a circle of 0.32 alpha opacity, and Medium severity crimes produce a circle of 0.16 
 
-Opacity ratios are as follows:
-Low Severity - 0.08
-Medium Severity - 0.16
-High Severity - 0.32
-
-Some tuning may be needed for accuracy, but currently 1 high severity crime counts for 4 low severity crimes. Medium is 2. 
+Some tuning may be needed for accuracy, but currently 1 high severity crime counts for 2 medium severity crimes.
 
 ## Circles
 
